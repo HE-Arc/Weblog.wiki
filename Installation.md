@@ -24,3 +24,5 @@ Test l'installation de Django :
 `import django`
 
 `print(django.get_version())`
+
+Création d'un projet Django `django-admin startproject Weblog`
