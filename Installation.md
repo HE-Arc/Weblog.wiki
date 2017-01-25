@@ -2,7 +2,6 @@
 
 ##Pour installer Django Windows : https://docs.djangoproject.com/fr/1.10/howto/windows/
 
-
 Installer Anaconda : https://www.continuum.io/downloads
 
 Vérifier la version de python `python --version`
@@ -26,3 +25,10 @@ Test l'installation de Django :
 `print(django.get_version())`
 
 Création d'un projet Django `django-admin startproject Weblog`
+
+## Installer PostgreSQL
+
+Installer PostgreSQL : https://www.postgresql.org/download/
+
+Installer pgAdmin (faculutatif) : https://www.pgadmin.org/download/
+
