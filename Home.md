@@ -1,3 +1,3 @@
-Welcome to the Weblog wiki!
+# Welcome to the Weblog wiki!
 
-Installation
+[[Installation|Installation]]
