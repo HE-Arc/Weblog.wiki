@@ -1,6 +1,6 @@
 # Conception Detaillée
 
-Weblog est un projet réaliser lors du cours de développement web de 3eme années. Il est développer avec le framework Django.
+Weblog est un projet réalisé lors du cours de développement web de la troisième année de la HE-Arc. Il est développé avec le framework Django.
 Le but du projet est de réaliser un blog simple facilement customisable par l'auteur.
 
 Les principaux objectifs sont :
@@ -15,8 +15,8 @@ Les principaux objectifs sont :
     * Par catégorie
 * Widget du blog
     * A propos de l'auteur 
-    * Mots cles
-    * Reseau sociaux
+    * Mots-clés
+    * Réseau sociaux
     * Blog historique 
     * ....
 
@@ -24,8 +24,8 @@ Les principaux objectifs sont :
 Pour manager le blog l'auteur aura une page d'administrateur
 * Accessible par l'URL 
     * ex : Weblog/admin
-* Création/Edition/Suppression des articles
-* Moderation des commentaires
-* Choix des catégorie du blog
+* Création/Édition/Suppression des articles
+* Modération des commentaires
+* Choix des catégories du blog
 * Customisation du blog 
 
