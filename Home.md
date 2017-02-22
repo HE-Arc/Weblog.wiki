@@ -1,3 +1,5 @@
 # Welcome to the Weblog wiki!
 
 [[Installation|Installation]]
+
+[[Conception Detaillée|Conception Detaillée]]
