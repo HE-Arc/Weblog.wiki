@@ -19,6 +19,8 @@ Les principaux objectifs sont :
     * Reseau sociaux
     * Blog historique 
     * ....
+
+
 Pour manager le blog l'auteur aura une page d'administrateur
 * Accessible par l'URL 
     * ex : Weblog/admin
