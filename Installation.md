@@ -30,5 +30,5 @@ Création d'un projet Django `django-admin startproject Weblog`
 
 Installer PostgreSQL : https://www.postgresql.org/download/
 
-Installer pgAdmin (faculutatif) : https://www.pgadmin.org/download/
+Installer pgAdmin (facultatif) : https://www.pgadmin.org/download/
 
